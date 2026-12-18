@@ -21,6 +21,7 @@ A convolutional neural network trained from scratch in PyTorch to classify the C
 | Classifier | Flatten → Dropout(0.3) → Linear(2048→256) → ReLU → Dropout(0.3) → Linear(256→10) | 10 logits |
 
 **Training**
+- The Training process was carried out on a Google Collab GPU
 - Loss: cross-entropy. Optimizer: Adam (lr = 1e-3, weight decay = 1e-4).
 - Learning rate schedule: cosine annealing over 30 epochs. Batch size: 64.
 - Backpropagation per batch: `forward pass` → `loss` → `loss.backward()` → `optimizer.step()`.
